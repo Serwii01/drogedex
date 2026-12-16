@@ -31,8 +31,8 @@ const links = disenos.map((d) => ({ ...d, href: rutaEnDiseno(path, d.base) }));
 <style>
   .dx-switch {
     position: fixed;
-    left: 14px;
-    bottom: 14px;
+    left: calc(14px + env(safe-area-inset-left));
+    bottom: calc(14px + env(safe-area-inset-bottom));
     z-index: 90;
     display: flex;
     align-items: center;
@@ -50,6 +50,6 @@ const links = disenos.map((d) => ({ ...d, href: rutaEnDiseno(path, d.base) }));
   .dx-switch a { padding: 7px 10px; color: inherit; text-decoration: none; border: 0; }
   .dx-switch a:hover { background: rgba(255, 255, 255, 0.12); }
   .dx-switch a.dx-on { background: #f2f0ea; color: #0a0a0a; }
-  @media (max-width: 520px) { .dx-l { display: none; } .dx-switch { left: 8px; bottom: 8px; } }
+  @media (max-width: 520px) { .dx-l { display: none; } .dx-switch { left: calc(8px + env(safe-area-inset-left)); bottom: calc(8px + env(safe-area-inset-bottom)); } }
   @media print { .dx-switch { display: none; } }
 </style>

@@ -1,13 +1,17 @@
 {
+  "id": "/",
   "name": "DROGEDEX — Enciclopedia de sustancias psicoactivas",
   "short_name": "DROGEDEX",
   "description": "Enciclopedia de sustancias psicoactivas con enfoque de reducción de riesgos. Proyecto académico (TFG de Psicología).",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "background_color": "#090909",
   "theme_color": "#090909",
   "lang": "es",
+  "dir": "ltr",
+  "prefer_related_applications": false,
   "categories": ["education", "health"],
   "icons": [
     {
@@ -52,6 +56,12 @@
       "name": "Sustancias",
       "short_name": "Sustancias",
       "url": "/sustancias",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Comparar",
+      "short_name": "Comparar",
+      "url": "/comparar",
       "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
