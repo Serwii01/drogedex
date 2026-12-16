@@ -96,9 +96,13 @@ for (const a of comboKeys) for (const b of comboKeys) if (a.key !== b.key) table
     $('dur').innerHTML = s;
   }
 
+  const depress = ['opi', 'benzo', 'ghb', 'alc', 'tram'];
   function mix(a, b) {
     if (!a.combo || !b.combo) { $('mix').innerHTML = '<p class="na">No hay datos de interacción para alguna de las dos.</p>'; return; }
-    const p = a.combo === b.combo ? { r: 'C', n: 'Misma clase farmacológica: efectos y riesgos se suman.' } : table[`${a.combo}|${b.combo}`];
+    const same = depress.includes(a.combo)
+      ? { r: 'X', n: 'Dos sustancias de la misma clase depresora: la depresión respiratoria se suma.' }
+      : { r: 'C', n: 'Misma clase farmacológica: efectos y riesgos se suman; tolerancia cruzada.' };
+    const p = a.combo === b.combo ? same : table[`${a.combo}|${b.combo}`];
     const info = riskInfo[p.r];
     $('mix').innerHTML = `<div class="mx" style="--r:${info.color}"><span class="tg">${info.short}</span><div><strong>${esc(a.name)} + ${esc(b.name)}</strong><span class="rl">${info.label}</span><p>${esc(p.n || info.text)}</p></div></div>`;
   }

@@ -19,8 +19,10 @@ const widths = p ? [640, 1280, 2000].filter((w, i) => i === 0 || w <= p.w) : [];
         height={p.h}
         loading="lazy"
         decoding="async"
+        onerror="this.closest('figure').classList.add('fail')"
       />
     </a>
+    <p class="fallback label">Fotografía no disponible</p>
     <figcaption>
       <span class="label">Foto · {p.author}</span>
       <span class="label">{p.license}</span>
@@ -34,4 +36,8 @@ const widths = p ? [640, 1280, 2000].filter((w, i) => i === 0 || w <= p.w) : [];
   img { width: 100%; height: auto; max-height: 78vh; object-fit: contain; display: block; }
   figcaption { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 10px 12px; border-top: 1px solid var(--line); background: var(--bg-2); }
   figcaption a:hover { color: var(--acid); }
+  .photo { position: relative; }
+  .fallback { display: none; padding: 32px 12px; text-align: center; margin: 0; }
+  .photo:global(.fail) a { display: none; }
+  .photo:global(.fail) .fallback { display: block; }
 </style>

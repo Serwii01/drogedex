@@ -164,7 +164,7 @@ function prefixLinks(text) {
   out += text.slice(i);
   return out
     .replace(/href="(\/(?!\/)(?!favicon)[^"]*)"/g, (m, p) => `href={u('${p}')}`)
-    .replace(/(\bh:\s*)(`\/[^`]*`)/g, '$1u($2)')
+    .replace(/(\bh:\s*)(`\/[^`]*`|\w+\.href)/g, '$1u($2)')
     .replace(/new URL\((`\/[^`]*`|'\/[^']*')/g, 'new URL(u($1)')
     .replace(/\.startsWith\(((?:\w+\.)*href)\)/g, '.startsWith(u($1))');
 }
@@ -197,8 +197,8 @@ if (existsSync(layoutFile)) {
   let rel = posix(relative(dirname(layoutFile), join(SRC, 'components', 'ThemeSwitch.astro')));
   let relD = posix(relative(dirname(layoutFile), join(SRC, 'data', 'disenos')));
   t = addImport(t, layoutFile, `import ThemeSwitch from '${rel}';\nimport { rutaSinDiseno } from '${relD}';`);
-  t = t.replace('</head>', `  <link rel="canonical" href={new URL(rutaSinDiseno(Astro.url.pathname), Astro.site).href} />\n  </head>`);
-  t = t.replace('</body>', `  <ThemeSwitch actual="${id}" />\n  </body>`);
+  t = t.replace('</head>', `  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />\n  <link rel="manifest" href="/manifest.webmanifest" />\n  <meta name="apple-mobile-web-app-capable" content="yes" />\n  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />\n  <link rel="canonical" href={new URL(rutaSinDiseno(Astro.url.pathname), Astro.site).href} />\n  </head>`);
+  t = t.replace('</body>', `  <ThemeSwitch actual="${id}" />\n  <script is:inline>if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));</script>\n  </body>`);
   writeFileSync(layoutFile, t);
 } else {
   avisos.push('No hay layouts/Layout.astro: añade a mano <ThemeSwitch> y la URL canónica');

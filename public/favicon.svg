@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0a0a0a"/><circle cx="32" cy="32" r="20" fill="none" stroke="#d4ff3a" stroke-width="4"/><circle cx="32" cy="32" r="6" fill="#d4ff3a"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0a0a"/>
+  <g transform="translate(256 256) rotate(-45)">
+    <defs>
+      <clipPath id="pill">
+        <rect x="-152" y="-76" width="304" height="152" rx="76"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#pill)">
+      <rect x="-152" y="-76" width="152" height="152" fill="#d4ff3a"/>
+      <rect x="0" y="-76" width="152" height="152" fill="#e9e9e4"/>
+      <rect x="-3" y="-76" width="6" height="152" fill="#0a0a0a"/>
+    </g>
+    <rect x="-152" y="-76" width="304" height="152" rx="76" fill="none" stroke="#d4ff3a" stroke-width="8"/>
+  </g>
+</svg>

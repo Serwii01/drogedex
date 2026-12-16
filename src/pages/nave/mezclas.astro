@@ -106,7 +106,7 @@ const depress = ['opi', 'benzo', 'ghb', 'alc', 'tram'];
   $('clear').onclick = () => { btns.forEach((b) => b.setAttribute('aria-pressed', 'false')); update(); };
 
   const pre = new URLSearchParams(location.search).get('s');
-  if (pre) pre.split(',').forEach((s) => btns.find((b) => b.dataset.slug === s)?.setAttribute('aria-pressed', 'true'));
+  if (pre) [...new Set(pre.split(','))].slice(0, 5).forEach((s) => btns.find((b) => b.dataset.slug === s)?.setAttribute('aria-pressed', 'true'));
   update();
 </script>
 

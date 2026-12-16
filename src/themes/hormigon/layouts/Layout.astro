@@ -15,7 +15,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
 const index = [
   ...substances.map((s) => ({ t: s.name, s: `#${pad(s.n)} · ${familyById[s.family].name}`, h: u(`/sustancias/${s.slug}`), k: [s.name, s.symbol, ...s.aka].join(' ') })),
-  ...rooms.map((r) => ({ t: r.label, s: r.sub, h: r.href, k: r.label })),
+  ...rooms.map((r) => ({ t: r.label, s: r.sub, h: u(r.href), k: r.label })),
 ];
 ---
 <!doctype html>
@@ -27,6 +27,10 @@ const index = [
     <meta name="description" content={description} />
     <meta name="theme-color" content="#090909" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -156,5 +160,10 @@ const index = [
       .row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     </style>
     <ThemeSwitch actual="hormigon" />
+    <script is:inline>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+      }
+    </script>
   </body>
 </html>

@@ -22,4 +22,5 @@ const link = `https://pubchem.ncbi.nlm.nih.gov/#query=${encodeURIComponent(query
   .fallback { display: none; position: absolute; inset: 0; place-items: center; }
   .struct:global(.fail) img { visibility: hidden; }
   .struct:global(.fail) .fallback { display: grid; }
+  @media print { .struct { background: #fff; } img { filter: none; mix-blend-mode: normal; } }
 </style>

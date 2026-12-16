@@ -1,0 +1,58 @@
+{
+  "name": "DROGEDEX — Enciclopedia de sustancias psicoactivas",
+  "short_name": "DROGEDEX",
+  "description": "Enciclopedia de sustancias psicoactivas con enfoque de reducción de riesgos. Proyecto académico (TFG de Psicología).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "lang": "es",
+  "categories": ["education", "health"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Emergencias 112",
+      "short_name": "112",
+      "url": "/emergencias",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Comprobador de mezclas",
+      "short_name": "Mezclas",
+      "url": "/mezclas",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Sustancias",
+      "short_name": "Sustancias",
+      "url": "/sustancias",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
