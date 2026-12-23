@@ -66,6 +66,7 @@ const url = new URL(`/sustancias/${s.slug}`, Astro.site).href;
             {s.aka.map((a) => <span class="chip">{a}</span>)}
           </div>
           <div class="tools noprint">
+            <a class="btn" href="#molecula">Ver en 3D</a>
             <button class="btn" id="cite" type="button">Citar APA</button>
             <button class="btn" id="print" type="button">Imprimir / PDF</button>
             <a class="btn" href={`/comparar?a=${s.slug}&b=${s.slug === 'alcohol' ? 'cannabis' : 'alcohol'}`}>Comparar</a>
@@ -109,7 +110,7 @@ const url = new URL(`/sustancias/${s.slug}`, Astro.site).href;
           <span class="idx">02 / IMAGEN</span>
           <div>
             <h2>Foto, molécula & firma</h2>
-            <p>Fotografía real (Wikimedia Commons, licencia libre), estructura química (PubChem) y firma visual generativa, única para cada sustancia.</p>
+            <p>Compara las fotografías con los modelos 3D. También puedes explorar la estructura molecular de PubChem y la firma visual de esta ficha.</p>
           </div>
         </div>
         <Photo slug={s.slug} name={s.name} />

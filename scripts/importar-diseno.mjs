@@ -119,6 +119,8 @@ const isModule = (p) =>
   (existsSync(p) && statSync(p).isFile()) || existsSync(p + '.ts') || existsSync(join(p, 'index.ts'));
 
 function target(relFromVarSrc) {
+  // El visor y el archivo fotográfico son comunes a los tres diseños.
+  if (['components/Structure.astro', 'components/Photo.astro'].includes(relFromVarSrc)) return join(SRC, relFromVarSrc);
   if (relFromVarSrc.startsWith('data/interactions')) return join(THEME, 'data', 'interactions.ts');
   if (relFromVarSrc === 'data' || relFromVarSrc.startsWith('data/')) {
     const own = join(THEME, relFromVarSrc);

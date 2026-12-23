@@ -1,43 +1,93 @@
 ---
-/** Fotografía real (Wikimedia Commons, licencia libre) con crédito obligatorio. */
-import { photos, photoAt } from '../data/photos';
-
+import catalogue from '../data/galeria.json';
 interface Props { slug: string; name: string }
-const { slug, name } = Astro.props;
-const p = photos[slug];
-const widths = p ? [640, 1280, 2000].filter((w, i) => i === 0 || w <= p.w) : [];
+const {slug,name}=Astro.props;
+const images=catalogue[slug as keyof typeof catalogue];
+const theme=Astro.url.pathname.split('/')[1];
+const num=(i:number)=>String(i).padStart(2,'0');
 ---
-{p && (
-  <figure class="photo">
-    <a href={p.src} target="_blank" rel="noopener" aria-label={`Abrir la foto de ${name} a tamaño completo`}>
-      <img
-        src={photoAt(p, 1280)}
-        srcset={widths.map((w) => `${photoAt(p, w)} ${Math.min(w, p.w)}w`).join(', ')}
-        sizes="(max-width: 900px) 100vw, 1200px"
-        alt={`Fotografía de ${name}`}
-        width={p.w}
-        height={p.h}
-        loading="lazy"
-        decoding="async"
-        onerror="this.closest('figure').classList.add('fail')"
-      />
+<photo-archive data-theme={theme} role="region" aria-label={`Fotografías de ${name}`} aria-roledescription="carrusel" id="fotos" tabindex="0">
+  <div class="strip">
+    <span>Archivo fotográfico</span>
+    <div class="controls">
+      <button type="button" data-prev aria-label="Foto anterior">←</button>
+      <output aria-live="polite">01 / {num(images.length)}</output>
+      <button type="button" data-next aria-label="Foto siguiente">→</button>
+    </div>
+  </div>
+  {images.map((p,i)=><figure hidden={i!==0}>
+    <a class="frame" href={p.src} target="_blank" rel="noopener" aria-label={`Ampliar foto de ${name} · ${p.caption}`}>
+      <img src={p.src} alt={name+' · '+p.caption} loading="lazy" decoding="async" />
+      <span aria-hidden="true">↗</span>
     </a>
-    <p class="fallback label">Fotografía no disponible</p>
     <figcaption>
-      <span class="label">Foto · {p.author}</span>
-      <span class="label">{p.license}</span>
-      <a class="label" href={p.page} target="_blank" rel="noopener">Wikimedia Commons ↗</a>
+      <strong>{p.caption}</strong>
+      <span>{p.author} · <a href={p.rights} target="_blank" rel="noopener">{p.license}</a></span>
+      <a href={p.page} target="_blank" rel="noopener">Fuente ↗</a>
     </figcaption>
-  </figure>
-)}
-
+  </figure>)}
+  <div class="thumbs">{images.map((p,i)=><button type="button" data-index={i} aria-pressed={i===0?'true':'false'} aria-label={`Foto ${i+1} · ${p.caption}`}><img src={p.src} alt="" loading="lazy"/></button>) }<a class="to-model" href="#molecula">Ver 3D ↓</a></div>
+</photo-archive>
+<script>
+  class PhotoArchive extends HTMLElement {
+    connectedCallback(){
+      const frames=this.querySelectorAll('figure');
+      const thumbs=this.querySelectorAll<HTMLButtonElement>('[data-index]');
+      let current=0,start:Touch|undefined;
+      const number=(n:number)=>String(n).padStart(2,'0');
+      const show=(index:number)=>{
+        current=(index+frames.length)%frames.length;
+        frames.forEach((frame,i)=>frame.hidden=i!==current);
+        thumbs.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===current)));
+        this.querySelector('output')!.textContent=number(current+1)+' / '+number(frames.length);
+      };
+      this.querySelector<HTMLButtonElement>('[data-prev]')!.onclick=()=>show(current-1);
+      this.querySelector<HTMLButtonElement>('[data-next]')!.onclick=()=>show(current+1);
+      thumbs.forEach((button,i)=>button.onclick=()=>show(i));
+      this.onkeydown=e=>{
+        if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+          e.stopPropagation();e.preventDefault();show(current+(e.key==='ArrowRight'?1:-1));
+        }
+      };
+      this.ontouchstart=e=>{start=e.touches.length===1?e.touches[0]:undefined};
+      this.ontouchend=e=>{
+        if(!start)return;
+        const t=e.changedTouches[0], dx=t.clientX-start.clientX,dy=t.clientY-start.clientY;
+        start=undefined;
+        if(Math.abs(dx)>45&&Math.abs(dx)>1.5*Math.abs(dy))show(current+(dx<0?1:-1));
+      };
+    }
+  }
+  customElements.define('photo-archive',PhotoArchive);
+</script>
 <style>
-  .photo { margin: 0 0 12px; border: 1px solid var(--line); background: #000; }
-  img { width: 100%; height: auto; max-height: 78vh; object-fit: contain; display: block; }
-  figcaption { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 10px 12px; border-top: 1px solid var(--line); background: var(--bg-2); }
-  figcaption a:hover { color: var(--acid); }
-  .photo { position: relative; }
-  .fallback { display: none; padding: 32px 12px; text-align: center; margin: 0; }
-  .photo:global(.fail) a { display: none; }
-  .photo:global(.fail) .fallback { display: block; }
+  photo-archive {--accent:var(--acid,var(--hazard));--surface:var(--bg-2,var(--concrete));display:block;min-width:0;margin:0 0 16px;scroll-margin-top:94px;border:1px solid var(--line-2);background:var(--surface);font:11px/1.5 var(--mono);letter-spacing:.04em}
+  figure{margin:0}
+  [hidden]{display:none!important}
+  .strip,.controls,figcaption,.thumbs{display:flex;align-items:center;gap:12px}
+  .strip{justify-content:space-between;padding-left:14px;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid var(--line-2)}
+  .controls{gap:4px;flex-shrink:0}
+  button{cursor:pointer;border:none;background:none;color:inherit;padding:0;min-width:40px;height:42px;font:18px var(--mono)}
+  button:hover,a:hover{color:var(--accent)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .frame{position:relative;display:block;background:#090909;touch-action:pan-y pinch-zoom}
+  .frame span{position:absolute;right:9px;bottom:9px;background:#111c;color:white;padding:6px 10px;font-size:16px}
+  .frame img{display:block;width:100%;height:clamp(240px,32vw,460px);object-fit:contain}
+  [data-theme=sustancias] .frame img{height:clamp(270px,49vw,65vh)}
+  figcaption{flex-wrap:wrap;gap:4px 12px;padding:10px 14px;overflow-wrap:anywhere}
+  figcaption strong{font:600 14px/1.4 var(--display,var(--stencil));width:100%}
+  figcaption span{color:#aeaea8}
+  figcaption > a{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+  .thumbs{padding:0 14px 12px;gap:8px}
+  .to-model{margin-left:auto;white-space:nowrap;font-weight:700;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+  .thumbs button{width:68px;height:48px;opacity:.62;border:2px solid transparent}
+  .thumbs [aria-pressed=true],.thumbs button:hover{opacity:1;border-color:var(--accent)}
+  .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+  [data-theme=nave]{background:var(--paper);color:var(--ink);border:0;padding:0 9px 2px}
+  [data-theme=nave] .strip{padding-left:6px;border:0}
+  [data-theme=nave] figcaption span{color:#48453d}
+  [data-theme=nave] figcaption,[data-theme=nave] .thumbs{padding-inline:6px}
+  [data-theme=hormigon]{border-inline:0;background:transparent}
+  @media(max-width:500px){.thumbs{gap:4px;padding-inline:6px}.thumbs button{width:clamp(35px,13vw,60px);min-width:0;height:39px}.to-model{font-size:10px}.strip{font-size:10px;letter-spacing:0;padding-left:8px;gap:0}.controls{gap:0}}
+  @media print{.controls,.thumbs,.frame span{display:none}}
 </style>

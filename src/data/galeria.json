@@ -1,0 +1,832 @@
+{
+  "heroina": [
+    {
+      "src": "/archivo/heroina-0.jpg",
+      "caption": "Resina oscura",
+      "author": "Autor no indicado",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Heroin_black_tar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Heroin_black_tar.jpg"
+    },
+    {
+      "src": "/archivo/heroina-1.jpg",
+      "caption": "Envases de diamorfina",
+      "author": "Pete Chapman",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamorphine_ampoules.JPG"
+    },
+    {
+      "src": "/archivo/heroina-2.jpg",
+      "caption": "Muestras incautadas",
+      "author": "Customs Border Protection",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Heroin_Pellets.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Heroin_Pellets.jpg"
+    }
+  ],
+  "morfina": [
+    {
+      "src": "/archivo/morfina-0.jpg",
+      "caption": "Ampolla veterinaria",
+      "author": "DanielTahar",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Morphine_Ampoule_For_Veterinary_Use.jpg"
+    },
+    {
+      "src": "/archivo/morfina-1.jpg",
+      "caption": "Vial de morfina",
+      "author": "Vaprotan",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Morphine_vial.JPG"
+    },
+    {
+      "src": "/archivo/morfina-2.jpg",
+      "caption": "Presentación histórica",
+      "author": "KingaNBM",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Tubunic_ampoules,_morphine_shots_for_one_time_use_in_metal_tin,_British_military_issue,_second_world_war.JPG"
+    }
+  ],
+  "fentanilo": [
+    {
+      "src": "/archivo/fentanilo-0.jpg",
+      "caption": "Presentación farmacéutica",
+      "author": "User:Crohnie",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Fentanyl_lollipops_Actiq_400_mcg.jpg"
+    },
+    {
+      "src": "/archivo/fentanilo-1.jpg",
+      "caption": "Mezcla de manitol y fentanilo",
+      "author": "DEA",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:DEA_-_mannitol_and_fentanyl_mix.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:DEA_-_mannitol_and_fentanyl_mix.jpg"
+    },
+    {
+      "src": "/archivo/fentanilo-2.jpg",
+      "caption": "Tira de análisis",
+      "author": "WikiLinuz",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Fentanyl-test-strip.jpg"
+    }
+  ],
+  "oxicodona": [
+    {
+      "src": "/archivo/oxicodona-0.jpg",
+      "caption": "Cápsulas y envase",
+      "author": "Praetorian11",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:OnyNorm_f%C3%B6rpackning.jpg"
+    },
+    {
+      "src": "/archivo/oxicodona-1.jpg",
+      "caption": "Blíster de seguridad",
+      "author": "GeoTrinity (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:GT-Oxycodon-Sicherheitsblister.jpg"
+    }
+  ],
+  "codeina": [
+    {
+      "src": "/archivo/codeina-0.jpg",
+      "caption": "Jarabe con codeína y prometazina",
+      "author": "Stickpen",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Coughsyrup-promethcode.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coughsyrup-promethcode.jpg"
+    },
+    {
+      "src": "/archivo/codeina-1.jpg",
+      "caption": "Envase de comprimidos",
+      "author": "Stefan Bellini",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Codeine_Tablets_Package_Teva_60_mg_2017.jpg"
+    },
+    {
+      "src": "/archivo/codeina-2.jpg",
+      "caption": "Caja histórica de farmacia",
+      "author": "David J (sebilden),",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Codeine_phosphate_cakes.jpg"
+    },
+    {
+      "src": "/archivo/codeina-3.jpg",
+      "caption": "Fosfato de codeína",
+      "author": "phenida@PHENTANYL",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Codeine-phosphate.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Codeine-phosphate.jpg"
+    }
+  ],
+  "metadona": [
+    {
+      "src": "/archivo/metadona-0.jpg",
+      "caption": "Comprimido por ambas caras",
+      "author": "Fuzzform at en.wikipedia",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Methadone_40mg.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Methadone_40mg.jpg"
+    },
+    {
+      "src": "/archivo/metadona-1.jpg",
+      "caption": "Frascos de metadona",
+      "author": "Original uploader was Raziel at fr.wikipedia",
+      "license": "CC BY-SA 2.0 fr",
+      "rights": "https://creativecommons.org/licenses/by-sa/2.0/fr/",
+      "page": "https://commons.wikimedia.org/wiki/File:Chlorydrate_de_M%C3%A9thadone.jpg"
+    },
+    {
+      "src": "/archivo/metadona-2.jpg",
+      "caption": "Clínica de metadona en 1973",
+      "author": "Marion S. Trikosko",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Methadone_Clinic_1973.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Methadone_Clinic_1973.jpg"
+    }
+  ],
+  "tramadol": [
+    {
+      "src": "/archivo/tramadol-0.jpg",
+      "caption": "Anverso y reverso",
+      "author": "Rotellam1",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:50_mg_Tramadol_HCl_tablets_(generic_Ultram)_marketed_by_Amneal_Pharmaceuticals.jpg"
+    },
+    {
+      "src": "/archivo/tramadol-1.jpg",
+      "caption": "Blíster de un medicamento combinado",
+      "author": "Kudpung",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Ultracet_tablets.jpg"
+    },
+    {
+      "src": "/archivo/tramadol-2.jpg",
+      "caption": "Envase de solución inyectable",
+      "author": "Baekun108",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Contramal_100mg_injection.jpg"
+    }
+  ],
+  "kratom": [
+    {
+      "src": "/archivo/kratom-0.jpg",
+      "caption": "Hoja e inflorescencia",
+      "author": "Thehealingeast",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Kratom_leaves.jpg"
+    },
+    {
+      "src": "/archivo/kratom-1.jpg",
+      "caption": "Planta de kratom",
+      "author": "Philipola",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Kratom_plant.jpg"
+    },
+    {
+      "src": "/archivo/kratom-2.jpg",
+      "caption": "Hojas secas",
+      "author": "Coaster420",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Kratom.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kratom.jpg"
+    }
+  ],
+  "cocaina": [
+    {
+      "src": "/archivo/cocaina-0.jpg",
+      "caption": "Clorhidrato en polvo",
+      "author": "An employee of the DEA",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:CocaineHydrochloridePowder.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:CocaineHydrochloridePowder.jpg"
+    },
+    {
+      "src": "/archivo/cocaina-1.jpg",
+      "caption": "Bolsa con restos de polvo",
+      "author": "SimmeD",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Bag_of_cocaine.jpg"
+    },
+    {
+      "src": "/archivo/cocaina-2.jpg",
+      "caption": "Imagen de inspección aduanera",
+      "author": "Bundesministerium für Finanzen",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:1_Kilo_Kokain_am_Flughafen_Innsbruck_aus_nachgesandtem_Gep%C3%A4ck_sichergestellt_(51317811912).jpg"
+    }
+  ],
+  "crack": [
+    {
+      "src": "/archivo/crack-0.jpg",
+      "caption": "Fragmentos de base",
+      "author": "DEA",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Rocks_of_crack_cocaine.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rocks_of_crack_cocaine.jpg"
+    },
+    {
+      "src": "/archivo/crack-1.jpg",
+      "caption": "Fragmentos y partículas",
+      "author": "Argv0",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Crack-cocaine-2-grams.jpeg"
+    }
+  ],
+  "anfetamina": [
+    {
+      "src": "/archivo/anfetamina-0.jpg",
+      "caption": "Muestra de anfetamina",
+      "author": "DMTrott",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Amphetamine_(Drug).jpg"
+    },
+    {
+      "src": "/archivo/anfetamina-1.jpg",
+      "caption": "Frasco y cápsulas de sales de anfetamina",
+      "author": "Ryanaxp at en.Wikipedia",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Adderall_bottle_and_capsules.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Adderall_bottle_and_capsules.jpg"
+    },
+    {
+      "src": "/archivo/anfetamina-2.jpg",
+      "caption": "Comprimidos de sales de anfetamina",
+      "author": "Tony Webster from Minneapolis, Minnesota, United States",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Adderall_-_Blue_Pills_-_ADD_or_ADHD_Medication_Prescription_(16868059814).jpg"
+    }
+  ],
+  "metanfetamina": [
+    {
+      "src": "/archivo/metanfetamina-0.jpg",
+      "caption": "Cristales",
+      "author": "WikiLinuz",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Crystal_methamphetamine_(2).jpg"
+    },
+    {
+      "src": "/archivo/metanfetamina-1.jpg",
+      "caption": "Fragmento cristalino",
+      "author": "DMTrott",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Methamphetamine_Shards.jpg"
+    },
+    {
+      "src": "/archivo/metanfetamina-2.jpg",
+      "caption": "Detalle de los cristales",
+      "author": "Radspunk",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Crystal_Meth.jpg"
+    }
+  ],
+  "mefedrona": [
+    {
+      "src": "/archivo/mefedrona-0.jpg",
+      "caption": "Muestra de mefedrona",
+      "author": "DMTrott",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mephedrone.jpg"
+    },
+    {
+      "src": "/archivo/mefedrona-1.png",
+      "caption": "Polvo de 4-MMC",
+      "author": "DEA",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:4mmc.png",
+      "page": "https://commons.wikimedia.org/wiki/File:4mmc.png"
+    },
+    {
+      "src": "/archivo/mefedrona-2.jpg",
+      "caption": "Envase etiquetado",
+      "author": "RusResearcher at Russian Wikipedia",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Meph_pack.jpg"
+    }
+  ],
+  "metilfenidato": [
+    {
+      "src": "/archivo/metilfenidato-0.jpg",
+      "caption": "Comprimido ranurado",
+      "author": "Kooty-sentinel at English Wikipedia",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Ritalin_Pill.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ritalin_Pill.jpg"
+    },
+    {
+      "src": "/archivo/metilfenidato-1.jpg",
+      "caption": "Blísteres y caja",
+      "author": "Adam from UK",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Ritalin_10mg_tablets.jpg"
+    },
+    {
+      "src": "/archivo/metilfenidato-2.jpg",
+      "caption": "Frasco histórico de Ritalin",
+      "author": "Wellcome Collection",
+      "license": "CC BY 4.0",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Empty_bottle_for_Ritalin_tablets,_England,_1954-1970_Wellcome_L0058213.jpg"
+    }
+  ],
+  "cafeina": [
+    {
+      "src": "/archivo/cafeina-0.jpg",
+      "caption": "Granos de café tostados",
+      "author": "MarkSweep",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg"
+    },
+    {
+      "src": "/archivo/cafeina-2.jpg",
+      "caption": "Detalle de un grano de café",
+      "author": "Heiti Paves",
+      "license": "CC BY 4.0",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:From_coffee_bean_to_instant_coffee_01.jpg"
+    },
+    {
+      "src": "/archivo/cafeina-3.jpg",
+      "caption": "Frasco de cafeína",
+      "author": "User:Dorgan",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Caffeine.JPG"
+    }
+  ],
+  "nicotina": [
+    {
+      "src": "/archivo/nicotina-0.jpg",
+      "caption": "Cigarrillo y filtro",
+      "author": "LoMit",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:L%26M_Finely_Cut_cigarettes_02.jpg"
+    },
+    {
+      "src": "/archivo/nicotina-1.jpg",
+      "caption": "Pastillas de nicotina",
+      "author": "User:Nizil Shah",
+      "license": "CC BY-SA 1.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicotine_pastille.jpg"
+    },
+    {
+      "src": "/archivo/nicotina-3.jpg",
+      "caption": "Productos de tabaco",
+      "author": "ROFI44WIK",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Nikotiinituotteita.jpg"
+    }
+  ],
+  "mdma": [
+    {
+      "src": "/archivo/mdma-0.jpg",
+      "caption": "Comprimidos con relieve",
+      "author": "Originally uploaded by Willy turner (Transferred by Gyrobo)",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Ecstasy_pills.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ecstasy_pills.jpg"
+    },
+    {
+      "src": "/archivo/mdma-1.jpg",
+      "caption": "Formas y acabados distintos",
+      "author": "The Drug Users Bible",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:MDMA_Pills.jpg"
+    },
+    {
+      "src": "/archivo/mdma-2.jpg",
+      "caption": "Comprimidos de distintos colores",
+      "author": "War wizard90",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Ecstasy_Pills.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ecstasy_Pills.jpg"
+    }
+  ],
+  "lsd": [
+    {
+      "src": "/archivo/lsd-0.jpg",
+      "caption": "Papel secante ilustrado",
+      "author": "Drogadicta",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:LSD_blotter_paper.jpg"
+    },
+    {
+      "src": "/archivo/lsd-1.jpg",
+      "caption": "Frasco cuentagotas",
+      "author": "Jlcoving",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:LiquidLSDBottle.jpg"
+    },
+    {
+      "src": "/archivo/lsd-2.jpg",
+      "caption": "Envase de ensayo clínico",
+      "author": "Multidisciplinary Association for Psychedelic Studies",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:LSD-clinical-trial-bottle.jpg"
+    }
+  ],
+  "psilocibina": [
+    {
+      "src": "/archivo/psilocibina-0.jpg",
+      "caption": "Psilocybe cubensis en su hábitat",
+      "author": "Robert van der Horst",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Imire_(Psilocybe_Cubensis_Zimbabwe)_9.jpg"
+    },
+    {
+      "src": "/archivo/psilocibina-1.jpg",
+      "caption": "Detalle del sombrero",
+      "author": "Robert van der Horst",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Imire_(Psilocybe_Cubensis_Zimbabwe)_6.jpg"
+    },
+    {
+      "src": "/archivo/psilocibina-2.jpg",
+      "caption": "Ejemplares y sustrato",
+      "author": "Robert van der Horst",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Imire_(Psilocybe_Cubensis_Zimbabwe)_3.jpg"
+    }
+  ],
+  "mescalina": [
+    {
+      "src": "/archivo/mescalina-0.jpg",
+      "caption": "Peyote visto desde arriba",
+      "author": "Autor no indicado",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg"
+    },
+    {
+      "src": "/archivo/mescalina-1.jpg",
+      "caption": "Lophophora williamsii",
+      "author": "YubKooka",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Lophophora_williamsii_Peyote.jpg"
+    },
+    {
+      "src": "/archivo/mescalina-2.jpg",
+      "caption": "Peyote en flor",
+      "author": "Dav Hir",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Lophophora_williamsii_Bl%C3%BCte.JPG"
+    }
+  ],
+  "dmt": [
+    {
+      "src": "/archivo/dmt-0.jpg",
+      "caption": "Ayahuasca en recipiente",
+      "author": "Apollo",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Ayahuasca_brewing_02.jpg"
+    },
+    {
+      "src": "/archivo/dmt-2.jpg",
+      "caption": "Liana de ayahuasca",
+      "author": "Anthony Baratier",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Pied_de_vigne_d%27Ayahuasca.jpg"
+    }
+  ],
+  "2c-b": [
+    {
+      "src": "/archivo/2c-b-0.jpg",
+      "caption": "Comprimido con corazón",
+      "author": "Retinafunk",
+      "license": "CC BY-SA 2.5",
+      "rights": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "page": "https://commons.wikimedia.org/wiki/File:2cb_pill.jpg"
+    },
+    {
+      "src": "/archivo/2c-b-1.jpg",
+      "caption": "Muestra en polvo atribuida a 2C-B",
+      "author": "DenysDoskach",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:2CBPowder.jpg"
+    }
+  ],
+  "ketamina": [
+    {
+      "src": "/archivo/ketamina-0.jpg",
+      "caption": "Viales de ketamina",
+      "author": "Psychonaught",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Ketamine_Vials.jpg"
+    },
+    {
+      "src": "/archivo/ketamina-1.jpg",
+      "caption": "Vial veterinario",
+      "author": "DanielTahar",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:A_vile_of_Ketamine_for_veterinary_use,_with_a_concentration_of_10mg_per_mL.jpg"
+    }
+  ],
+  "pcp": [
+    {
+      "src": "/archivo/pcp-0.jpg",
+      "caption": "Muestras en polvo y vial",
+      "author": "DEA",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Phencyclidine_(PCP).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Phencyclidine_(PCP).jpg"
+    },
+    {
+      "src": "/archivo/pcp-1.jpg",
+      "caption": "Fotografía de archivo de la DEA",
+      "author": "DEA",
+      "license": "Dominio público",
+      "rights": "https://www.justice.gov/archive/ndic/pubs4/4440/index.htm",
+      "page": "https://www.justice.gov/archive/ndic/pubs4/4440/index.htm"
+    }
+  ],
+  "dxm": [
+    {
+      "src": "/archivo/dxm-0.jpg",
+      "caption": "Jarabe con dextrometorfano",
+      "author": "The Drug Users Bible",
+      "license": "CC BY 2.0",
+      "rights": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Dextromethorphan_(DXM).jpg"
+    },
+    {
+      "src": "/archivo/dxm-1.jpg",
+      "caption": "Blíster de comprimidos",
+      "author": "Togabi",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Dextromethorphan_Tablet-15.jpg"
+    },
+    {
+      "src": "/archivo/dxm-2.jpg",
+      "caption": "Frasco y envase",
+      "author": "Rassnik",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Dextrometorfano.jpg"
+    }
+  ],
+  "oxido-nitroso": [
+    {
+      "src": "/archivo/oxido-nitroso-0.jpg",
+      "caption": "Cartuchos desechados",
+      "author": "Philafrenzy",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosa_cream_chargers_fly-tipped_at_Bakers_Hill_car_park_04.jpg"
+    },
+    {
+      "src": "/archivo/oxido-nitroso-1.jpg",
+      "caption": "Envases de uso alimentario",
+      "author": "Wonderfeel",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Whip-it%27s-Brand-Whip-Cream-Chargers.jpg"
+    },
+    {
+      "src": "/archivo/oxido-nitroso-2.jpg",
+      "caption": "Detalle del cartucho",
+      "author": "EvilHom3r",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:SparkwhipNitrousChargerBack.JPG"
+    }
+  ],
+  "alcohol": [
+    {
+      "src": "/archivo/alcohol-0.jpg",
+      "caption": "Cerveza en copa",
+      "author": "Christian \"VisualBeo\" Horvat",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Beer_wuerzburger_hofbraue_v.jpg"
+    },
+    {
+      "src": "/archivo/alcohol-1.jpg",
+      "caption": "Botellas de vidrio",
+      "author": "George Chernilevsky",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Beer_bottles_2018_G1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beer_bottles_2018_G1.jpg"
+    },
+    {
+      "src": "/archivo/alcohol-2.jpg",
+      "caption": "Cerveza y destilado",
+      "author": "Navin75",
+      "license": "CC BY-SA 2.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Beer_%26_Bourbon_-_Hazard,_KY_(2009-11-27_by_Navin75).jpg"
+    }
+  ],
+  "ghb": [
+    {
+      "src": "/archivo/ghb-0.jpg",
+      "caption": "Frasco de GBL, compuesto relacionado",
+      "author": "Leiem",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:%CE%93-butyrolactone.jpg"
+    },
+    {
+      "src": "/archivo/ghb-3.jpg",
+      "caption": "Kit de análisis para varias sustancias, incluido GHB",
+      "author": "Roberta F.",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:AbuGnost_anabolic_steroids_GHB_poppers_080810_48.jpg"
+    }
+  ],
+  "benzodiacepinas": [
+    {
+      "src": "/archivo/benzodiacepinas-0.jpg",
+      "caption": "Diazepam en comprimidos",
+      "author": "Tmeers91",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Diazepam_tablets.jpeg"
+    },
+    {
+      "src": "/archivo/benzodiacepinas-1.jpg",
+      "caption": "Blíster de diazepam",
+      "author": "ML5",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Diazepam5mgBlisterPack14.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Diazepam5mgBlisterPack14.JPG"
+    },
+    {
+      "src": "/archivo/benzodiacepinas-2.jpg",
+      "caption": "Frasco de farmacia",
+      "author": "Tmeers91",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Diazepam_stock_bottle_10mg_tabs.jpg"
+    }
+  ],
+  "barbituricos": [
+    {
+      "src": "/archivo/barbituricos-0.jpg",
+      "caption": "Tubos de Veronal",
+      "author": "Lupus in Saxonia",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Veronal_from_Bayer_in_glass_tubes_with_cork_caps_-_10_tablets_probably_produced_around_1940_in_the_Third_Reich.jpg"
+    },
+    {
+      "src": "/archivo/barbituricos-1.jpg",
+      "caption": "Frasco histórico de barbital",
+      "author": "Wellcome Collection",
+      "license": "CC BY 4.0",
+      "rights": "https://creativecommons.org/licenses/by/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Bottle_for_%27Veronal%27_crystals,_Germany,_1903-1950_Wellcome_L0057800.jpg"
+    }
+  ],
+  "cannabis": [
+    {
+      "src": "/archivo/cannabis-0.jpg",
+      "caption": "Cogollos envasados",
+      "author": "RoodyAlien",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:5_grams_of_cannabis_buds.jpg"
+    },
+    {
+      "src": "/archivo/cannabis-1.jpg",
+      "caption": "Detalle de las flores",
+      "author": "Efiks",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Marijuana_Buds.jpg"
+    },
+    {
+      "src": "/archivo/cannabis-2.jpg",
+      "caption": "Material vegetal en bolsa",
+      "author": "RoodyAlien",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:30_grams_of_cannabis_buds.jpg"
+    }
+  ],
+  "cannabinoides-sinteticos": [
+    {
+      "src": "/archivo/cannabinoides-sinteticos-0.jpg",
+      "caption": "Material vegetal comercializado como Spice",
+      "author": "G.W. Pomeroy",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:%27Spice%27_--_a_designer_synthetic_cannabinoid.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%27Spice%27_--_a_designer_synthetic_cannabinoid.jpg"
+    },
+    {
+      "src": "/archivo/cannabinoides-sinteticos-1.png",
+      "caption": "Material vegetal en una ficha de identificación",
+      "author": "Centers for Disease Control and Prevention",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Synthetic_cannabinoids_visual_classification_dictionary.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Synthetic_cannabinoids_visual_classification_dictionary.png"
+    }
+  ],
+  "escopolamina": [
+    {
+      "src": "/archivo/escopolamina-0.jpg",
+      "caption": "Flor de Brugmansia sanguinea",
+      "author": "Flobbadob",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Brugmansia_sanguinea_flower_translucency.jpg"
+    },
+    {
+      "src": "/archivo/escopolamina-1.jpg",
+      "caption": "Frasco de escopolamina",
+      "author": "Naddoddr",
+      "license": "CC0",
+      "rights": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Scopolamine.jpg"
+    },
+    {
+      "src": "/archivo/escopolamina-2.jpg",
+      "caption": "Planta de Brugmansia",
+      "author": "Jim Evans",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Angel_Trumpets_shrub_--_Brugmansia_suaveolens.jpg"
+    }
+  ],
+  "poppers": [
+    {
+      "src": "/archivo/poppers-0.jpg",
+      "caption": "Frasco de vidrio ámbar",
+      "author": "Xyboi at Dutch Wikipedia",
+      "license": "Dominio público",
+      "rights": "https://commons.wikimedia.org/wiki/File:Poppers_bottle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Poppers_bottle.jpg"
+    },
+    {
+      "src": "/archivo/poppers-1.jpg",
+      "caption": "Distintos envases comerciales",
+      "author": "Photo Claude TRUONG-NGOC",
+      "license": "CC BY-SA 4.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Flacons_de_poppers_avril_2018.jpg"
+    }
+  ],
+  "disolventes": [
+    {
+      "src": "/archivo/disolventes-0.jpg",
+      "caption": "Envase de adhesivo de contacto",
+      "author": "Mwnuk",
+      "license": "CC BY-SA 3.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Contact-cement_000000.jpg"
+    },
+    {
+      "src": "/archivo/disolventes-2.jpg",
+      "caption": "Esmalte con disolventes",
+      "author": "Flickr.com user \"amOuna™ The Pretty Psychopath BFH\"Cropped by uploader to remove frame.",
+      "license": "CC BY-SA 2.0",
+      "rights": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Nail_polish_drop.jpg"
+    }
+  ]
+}
